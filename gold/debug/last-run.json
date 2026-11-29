@@ -1,1 +1,1 @@
-{"id": "20261130-0017", "spot": {"g": 107.78, "src": "gold.de/goldpreis.de", "prev_close": 107.37, "high": 107.78, "low": 107.37}, "spot_err": null, "n_prices": 26, "changed": 10, "errors": {}, "wrote": ["prices", "spot"]}
+{"id": "20261130-0046", "spot": {"g": 108.7, "src": "gold.de/goldpreis.de", "prev_close": 107.37, "high": 108.7, "low": 107.37}, "spot_err": null, "n_prices": 26, "changed": 4, "errors": {}, "wrote": ["prices", "spot"]}
